@@ -711,9 +711,9 @@ Here are the ones actually worth knowing, grouped by what they do:
 
 - `-M gpp_password` — GPP `cPassword` in SYSVOL (decryptable creds). Classic.
 - `-M gpp_autologin` — autologon creds in GPP
-- `-M laps` — read LAPS-managed local admin passwords (if your user can)
+- `-M laps` — read LAPS-managed local admin passwords (if your user can) (ldap)
 - `-M get-desc-users` _(ldap)_ — pulls the AD **description** field; admins stash passwords there shockingly often
-- `-M lsassy` — dump LSASS remotely with admin creds (you used this idea on ERA)
+- `-M lsassy` — dump LSASS remotely with admin creds (you used this idea on ERA) (smb)
 
 **AD Certificate Services (increasingly common):**
 
