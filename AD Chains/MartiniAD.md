@@ -1,7 +1,5 @@
 Rustscan 10.1.20.46
 
-
-
 Open ports:
 
 | Port        | Service          |
