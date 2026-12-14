@@ -82,7 +82,9 @@ We will use git-dumper to extract the git files. Then we check the changes made 
 
 ┌──(kali㉿kali)-[~/offsec/challengelab/OSCPA/Crystal]
 └─$ cd ./crystal-git        # wherever you dumped it
-git diff-tree -p HEAD
+┌──(kali㉿kali)-[~/offsec/challengelab/OSCPA/Crystal]
+└─$ git diff-tree -p HEAD
+
 44a055daf7a0cd777f28f444c0d29ddf3ff08c54
 diff --git a/configuration/database.php b/configuration/database.php
 index 55b1645..8ad08b0 100644
