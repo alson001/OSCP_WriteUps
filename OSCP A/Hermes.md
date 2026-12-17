@@ -36,7 +36,7 @@ PORT     STATE SERVICE       VERSION
 ```
 Ports
 - 21 (ftp) - passive mode. Nothing gained.
-- 135, 445 (smb) - Failed anonymous login
+- 139, 445 (smb) - Failed anonymous login
 - 80 (web) - feroxbuster but could not dig too deeply
 Tried `samuel.haynes, samuel, haynes` as usernames for hydra list against rockyou.txt. Also tried against the same username and against the webpage cewl list. All did not work.
 ```

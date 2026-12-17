@@ -46,7 +46,7 @@ PORT      STATE SERVICE       VERSION
 ```
 Ports
 - 21 (ftp) - anonymous login requires password
-- 135, 445 (smb) - failed to enumerate
+- 139, 445 (smb) - failed to enumerate
 ```
 ┌──(kali㉿kali)-[~/offsec/shenzi]
 └─$ smbclient -L //192.168.234.55/ -N                          

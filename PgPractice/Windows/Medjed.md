@@ -75,7 +75,7 @@ PORT      STATE SERVICE       VERSION
 
 ```
 Ports
-- 135, 445 (smb) - failed enumeration on smb
+- 139, 445 (smb) - failed enumeration on smb
 ```
 ┌──(kali㉿kali)-[~/offsec/medjed]
 └─$ smbclient -L //192.168.111.127/ -N                                                                                    

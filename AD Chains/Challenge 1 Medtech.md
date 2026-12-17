@@ -15,7 +15,7 @@ Running nxc against 3 targets ━━━━━━━━━━━━━━━━�
 add `192.168.223.121 web02.medtech.com web02` to /etc/hosts.
 
 1. 192.168.x.121
-	- port 135, 445. Closed anonymous. Enum4linux:
+	- port 139, 445. Closed anonymous. Enum4linux:
 	  ```
 ==============================================================
 |    Domain Information via SMB session for 192.168.174.121    |

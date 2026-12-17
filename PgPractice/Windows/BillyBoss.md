@@ -52,7 +52,7 @@ PORT      STATE SERVICE          VERSION
 ```
 Ports
 - 21 (ftp) - failed anonymous login
-- 135, 445 (smb) - failed smb login. enum4linux failed
+- 139, 445 (smb) - failed smb login. enum4linux failed
 - 80 (web) - baget website.
 - 8081 (web) - Sonatype Sonatype Nexus Repository Manager OSS 3.21.0-05. Found an exploit on exploitdb that could potentially work. https://www.exploit-db.com/exploits/49385
 
